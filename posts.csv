@@ -1,0 +1,501 @@
+id,topic,text
+1,habits,Lay out your clothes the night before. That's one less decision before breakfast.
+2,psychology,Asking for a small favour can make someone like you more. It's known as the Ben Franklin effect.
+3,motivation,"Let them underestimate you. It's quiet there, and you can get work done."
+4,history,"The Hundred Years' War lasted 116 years, on and off. Historians round down too."
+5,tech,A flaky test is worse than no test. It trains the team to ignore red.
+6,motivation,Slow progress is still a different place from where you began.
+7,psychology,"Naming an emotion tends to soften it. ""I'm anxious"" is easier to carry than a fog with no label."
+8,habits,"Attach a new habit to an old one. After I brush my teeth, I stretch."
+9,history,"The first computer ""bug"" taped into a logbook was a real moth, found in 1947. Engineers already used the word."
+10,tech,"Users don't read. They scan, guess and click. Design for the guess."
+11,habits,Keep a list of small jobs for low-energy hours.
+12,motivation,What would you attempt if you only had to be better than last month?
+13,tech,"The goal was never to write code. It was to solve the problem, and sometimes the code was the longest way there."
+14,psychology,The sunk cost fallacy: staying because you've already stayed. The time is gone either way.
+15,history,Constantinople's walls held for about a thousand years. Then came very large cannon.
+16,tech,Measure first. The slow part is almost never where you think.
+17,psychology,Your mood edits your memories. On a bad day even good years look grey.
+18,motivation,You don't have to be the best in the room. Be the one who's still learning when the room empties.
+19,habits,Write the first line of the email you're avoiding. The second one usually follows.
+20,history,Woolly mammoths were still alive on Wrangel Island when the Great Pyramid was built.
+21,motivation,Let today be ordinary and useful. That's enough.
+22,habits,Reply to the two-minute emails now. Schedule the rest.
+23,history,"Tulip mania in 1630s Holland was real, but the tales of mass ruin were largely exaggerated by later writers."
+24,psychology,"People who say ""I'm fine"" quickly have usually practised."
+25,tech,Your phone has far more computing power than the machines that guided Apollo. We mostly use it to look at other people's lunch.
+26,history,"The eruption of Tambora in 1815 led to a ""year without a summer"" in 1816. Mary Shelley, stuck indoors, began Frankenstein."
+27,motivation,Don't trade what you want most for what's nearest.
+28,tech,The demo gods punish live demos. Record a backup.
+29,habits,"If it takes less than two minutes, do it before it joins a list."
+30,psychology,Kindness to a stranger lifts two moods for the price of one.
+31,tech,"""It works on my machine"" is not a defence. It is the first clue."
+32,psychology,Being alone and being lonely are different. One is a place and the other is a hunger.
+33,history,Ancient Egyptian workers at Deir el-Medina stopped work over late rations around 1157 BC. It's often called the first recorded strike.
+34,motivation,Make peace with being seen trying.
+35,habits,Charge your phone outside the bedroom. Mornings get noticeably quieter.
+36,history,"The fax machine was patented in 1843, more than thirty years before the telephone."
+37,tech,The hardest part of a distributed system is agreeing on what already happened.
+38,habits,Read ten pages a day. That's roughly twelve books a year.
+39,motivation,The version of you that you're building is watching how you handle today.
+40,psychology,More options don't always bring more happiness. Sometimes they just bring more second-guessing.
+41,history,Paper was developed in China nearly two thousand years ago. It took about a thousand years to become common in Europe.
+42,tech,"If users keep making the same mistake, it's your mistake."
+43,motivation,Ambition without rest is just a longer way of quitting.
+44,habits,Prepare tomorrow's lunch while tonight's dinner is still out.
+45,psychology,People rarely change their minds while being embarrassed. Leave them a dignified way out.
+46,history,"The Christmas Truce of 1914 saw enemies sing, trade gifts and, by some accounts, kick a ball around."
+47,motivation,"One good decision can't fix a life, but it can start a streak."
+48,habits,Choose a bedtime alarm as well as a morning one.
+49,tech,"A backup you have never restored is a hope, not a backup."
+50,psychology,"Placebo effects are real responses, not imaginary ones. Expectation is part of how we feel."
+51,motivation,You don't need to see the whole road. You need to see the next ten metres.
+52,history,"Lloyd's of London, the insurance market, began in a coffee house."
+53,tech,Time zones have humbled more engineers than algorithms ever will.
+54,psychology,A stranger who was rude to you got ten seconds. Don't give them the whole afternoon.
+55,habits,"Keep a ""not now"" list for good ideas that would wreck this week."
+56,psychology,"The brain learns what you repeat, including the complaints."
+57,tech,"The best code review comment is often a question. ""What happens if this list is empty?"" teaches more than ""handle empty lists."""
+58,motivation,You don't rise by standing on people. You rise by getting steadier.
+59,history,Nobody living through a turning point gets a caption telling them so.
+60,habits,Give everything you own a home. You'll stop searching and start finding.
+61,motivation,Work so that luck knows where to find you.
+62,habits,Eat slowly enough to notice you're full.
+63,psychology,We remember an experience largely by its peak and its ending. Finish things well.
+64,tech,"Friday afternoon deploys are fine, as long as you enjoy Friday night debugging."
+65,history,Rosa Parks was not simply tired in 1955. She was a trained and experienced activist.
+66,habits,Shrink the habit until it's hard to refuse. One push-up. One page. One minute.
+67,tech,"Phishing works on tired people, not stupid people. Slow down when a message is urgent."
+68,motivation,You owe your younger self a little gentleness and your older self a little effort.
+69,history,Smallpox killed hundreds of millions of people. In 1980 it was declared eradicated. We can do hard things together.
+70,psychology,Self-compassion isn't letting yourself off. It's refusing to kick yourself while you get up.
+71,tech,A small pull request gets reviewed. A huge one gets approved.
+72,habits,"Habits don't need motivation. They need a time, a place and a low bar."
+73,psychology,"If a compliment makes you uncomfortable, try two words: thank you."
+74,motivation,Failure is expensive only if you throw away the lesson.
+75,history,"Mongol rule linked much of Eurasia, moving goods and ideas along the same roads that armies had used."
+76,psychology,Confirmation bias doesn't feel like bias. It feels like finally finding good evidence.
+77,tech,An app that works offline respects your user's train ride.
+78,history,"John Snow helped trace an 1854 cholera outbreak in London to a single water pump, decades before germ theory was widely accepted."
+79,habits,Write tomorrow's top three tasks before you close the laptop today.
+80,motivation,"Keep going isn't always the advice. Sometimes it's ""go differently."""
+81,tech,"Loading spinners don't make software faster, but silence makes it feel broken."
+82,psychology,You will never win an argument with someone who needs you to be the villain.
+83,motivation,Don't wait for the mood. The mood is often waiting for you.
+84,history,Shackleton's Endurance expedition failed completely at its goal. He's remembered because every man on his ship's party came home.
+85,habits,Wait 24 hours before buying anything you didn't plan to buy.
+86,psychology,Curiosity and defensiveness struggle to share a room. Ask one real question and watch.
+87,habits,"Make your good habits obvious. Guitar on a stand, not in a case."
+88,motivation,"When you can't do everything, do one thing kindly and well."
+89,history,Gutenberg's press didn't just print books. It made it far harder to keep an idea quiet.
+90,tech,Start with the boring technology. Spend your novelty on the thing customers notice.
+91,history,The Chola navy crossed the Bay of Bengal around 1025 to raid ports in Southeast Asia.
+92,motivation,"Someone out there needs exactly what you keep calling ""not ready""."
+93,psychology,Worry feels like preparation. Check whether it ever produces a plan.
+94,tech,"Email is ancient, clumsy and undefeated."
+95,habits,"Weigh your week by energy, not only hours. When are you sharpest? Put the hard work there."
+96,psychology,"Being certain is a feeling, not a fact."
+97,tech,A good commit message answers one question: why did this need to change?
+98,habits,Set a timer for 25 minutes and do only one thing. Then take a break.
+99,motivation,A setback is data with feelings attached.
+100,history,"The first message sent over ARPANET in 1969 was meant to be ""login"". The system crashed after ""lo""."
+101,motivation,Your past can explain you. It doesn't have to employ you.
+102,habits,Keep one evening a week with nothing on it.
+103,history,"Ashoka won the Kalinga war, then had his remorse carved into rock. Few rulers have published their regret."
+104,psychology,"When you feel the urge to win the argument, ask what winning would get you."
+105,tech,Rubber duck debugging works because explaining a problem forces you to stop skipping steps.
+106,motivation,"Good things take time, and so does learning which things are good."
+107,psychology,A habit starts as a choice and ends as a setting.
+108,tech,Most performance problems are not slow code. They are fast code called ten thousand times.
+109,habits,Check your bank balance weekly. Avoiding it never made it bigger.
+110,history,"Athens invented a democracy that left out women, slaves and foreigners. Big ideas often start smaller than their name."
+111,psychology,Rest isn't a reward for finishing. It's part of how you finish.
+112,history,Medieval scholars knew the Earth was round. The flat-Earth Middle Ages is largely a later myth.
+113,tech,Test your site on a cheap phone with a weak signal. That's the real world.
+114,habits,Tell someone about the habit you're building. It gets harder to quietly drop.
+115,motivation,"Confidence usually arrives after the action, not before it."
+116,habits,Take three slow breaths before opening a difficult message.
+117,history,"Gandhi's 1930 Salt March covered about 240 miles, to protest a tax on something everyone needed."
+118,tech,The skill that ages best in the AI era is knowing what a good answer looks like.
+119,psychology,We judge ourselves by our intentions and others by their actions. Swap the two for a day and see what changes.
+120,motivation,"Excellence is mostly ordinary things, done carefully, for a long time."
+121,history,"Edward Jenner tested his smallpox vaccine in 1796. ""Vaccine"" comes from the Latin word for cow."
+122,tech,Your future self is a new team member with no context. Write the comment for them.
+123,habits,Sleep isn't what's left after the day. It's the foundation of the next one.
+124,psychology,"Kids copy what you do with stress, not what you say about it."
+125,motivation,Bravery isn't loud. Sometimes it's just going back in on Monday.
+126,history,In 1928 Alexander Fleming came back from holiday to a mouldy dish. That mess led to penicillin.
+127,habits,Learn five new words a week in a language you love.
+128,tech,"When you're stuck, change one thing at a time. Change three and you'll fix it without learning why."
+129,psychology,The way you talk to yourself after a mistake decides how soon you try again.
+130,motivation,Hope is a decision you sometimes have to make twice before breakfast.
+131,habits,"Put your keys in the same place every time. That's a small peace, renewed daily."
+132,psychology,Think of how long it should take. Now remember how long it took last time. Trust the second number.
+133,history,"The Black Death killed perhaps a third or more of Europe. In some places, surviving workers could demand higher wages."
+134,tech,Learn one debugger properly. It will repay you more than the next three frameworks.
+135,motivation,"Try. If it works, you're happy. If it doesn't, you're informed."
+136,psychology,The first offer in a negotiation pulls every later number toward it. That's anchoring.
+137,tech,Tests don't prove your code is right. They tell you when it stops being the same.
+138,motivation,Find people who clap when you win. Then clap for them louder.
+139,habits,Put a glass of water on your desk each time you sit down.
+140,history,"When Britain changed calendars in 1752, 2 September was followed by 14 September."
+141,psychology,Most arguments about dishes aren't about dishes.
+142,habits,Put a book where your phone usually sits.
+143,motivation,You don't need a new year. You need a next hour.
+144,tech,Two hours of planning feels slow. Two weeks of building the wrong thing feels fast right up until the demo.
+145,history,"The Library of Alexandria probably wasn't lost in one dramatic fire. It seems to have faded through damage, neglect and lost support."
+146,motivation,A year from now you'll have a year of practice or a year of reasons.
+147,history,Julius Caesar's calendar drifted about 11 minutes a year. By 1582 it took skipping ten days to repair it.
+148,habits,Tidy your phone's home screen. Keep only tools on page one.
+149,psychology,A calm reply is a form of strength that rarely gets applause.
+150,tech,Machine learning finds patterns. It has no idea which ones are embarrassing.
+151,motivation,The person you admire also had a first attempt they'd rather not show you.
+152,habits,"Say thank you in detail. ""Thanks for staying late on the report"" beats ""thanks for everything."""
+153,tech,"Null has been called a billion-dollar mistake by the man who invented the null reference, Tony Hoare."
+154,psychology,Jealousy is a clumsy map of what you want.
+155,history,Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.
+156,tech,"Open source runs much of the world, often maintained by someone answering issues after dinner."
+157,history,The Magna Carta failed within weeks of being sealed in 1215. Its later versions helped shape centuries of law.
+158,psychology,A true fact delivered with contempt is usually heard as contempt.
+159,motivation,Discipline is remembering what you want when you want something else.
+160,habits,"Batch your errands. One trip, one list, one hour."
+161,history,Many cathedrals took longer than a lifetime to build. The first masons worked for people they'd never meet.
+162,tech,Set a billing alert before you deploy anything. Future you will be grateful.
+163,habits,Take the stairs when it's fewer than four floors.
+164,psychology,You can't pour attention into two people at once. Choose the one in the room.
+165,motivation,Don't compare your roots to someone else's flowers.
+166,habits,"Have a shutdown ritual: close the tabs, write the next step, say ""done"" out loud."
+167,psychology,"Before making a big decision, sleep on it. Problems look different to a rested brain."
+168,history,"The Antikythera mechanism, over 2,000 years old, used bronze gears to predict the positions of the sky."
+169,tech,"If only one person can fix it, you don't have a system. You have a hostage situation."
+170,motivation,Nobody is coming to hand you permission. You can begin.
+171,habits,"Make the bed. It takes a minute, and the day begins with something finished."
+172,history,"Hedy Lamarr, a film star, co-patented a frequency-hopping radio system in 1942."
+173,tech,Tutorials feel like progress. Building without one is progress.
+174,motivation,Courage often looks like sending the email with your hands shaking.
+175,psychology,"Trust is built in small, dull moments: showing up, replying, remembering."
+176,habits,"Finish one book, course or project before starting the next."
+177,tech,"Close the forty tabs. If it mattered, you'll search for it again."
+178,motivation,Nobody remembers the days you felt like it. They're built from the days you didn't.
+179,history,Michelangelo complained in a poem about how much painting the Sistine Chapel ceiling hurt his body.
+180,psychology,"In a crowd, people wait for others to act. If you need help, point at one person and ask."
+181,habits,"Before bed, write down one thing that went right. Small counts."
+182,psychology,Tell someone a specific thing you admire about them. They may remember it for years.
+183,tech,"Regular expressions: you had one problem, and now you have a very short line nobody dares to edit."
+184,history,Nelson Mandela spent 27 years in prison and became president four years after his release.
+185,motivation,You can restart the day at 4 pm.
+186,tech,"A clear bug report is half the fix: what you did, what you expected, what you got."
+187,history,"The Inca ran a huge empire without a known writing system, keeping records on knotted cords called quipu."
+188,motivation,Be patient with your progress and impatient with your excuses.
+189,habits,"When a habit breaks, restart at the smallest version, not where you left off."
+190,psychology,Listening to reply and listening to understand look the same from outside. The other person can tell.
+191,history,Alexander the Great died at 32. His empire began breaking apart almost at once.
+192,habits,Leave ten minutes early. Calm is mostly margin.
+193,motivation,The gap between knowing and doing closes one awkward attempt at a time.
+194,psychology,A longer exhale than inhale can help settle you. It's free and nobody notices you doing it.
+195,tech,"Technical debt isn't bad code. It's a loan, and the question is whether you meant to take it."
+196,history,Laika went to space in 1957 with no plan for her return. Progress has names we should remember.
+197,tech,"Before you rewrite it, find out why it's strange. Strange code is often a scar from a real incident."
+198,psychology,"Perfectionism often looks like high standards. Underneath, it's frequently fear of being judged."
+199,motivation,Doubt is allowed in the car. It just doesn't get to drive.
+200,habits,Don't open your inbox until you've done one thing that matters.
+201,tech,Turn on two-factor authentication for your email first. Whoever owns your inbox can reset everything else.
+202,motivation,Finish what matters. Forgive yourself for the rest.
+203,psychology,"Rumination asks ""why me?"" on repeat. Reflection asks ""what now?"" once."
+204,history,Ketchup began as a fermented fish sauce in Southeast Asia. Tomatoes arrived late.
+205,habits,Ten minutes of tidying every evening beats a lost Saturday.
+206,psychology,"Uncertainty feels like danger to the body. Slow breathing is a way of saying ""not a tiger."""
+207,tech,You don't learn a language by reading syntax. You learn it by building something slightly too hard.
+208,habits,Keep caffeine to the first half of the day and see how your sleep responds.
+209,history,"Nintendo was founded in 1889, the same year the Eiffel Tower opened. It began with playing cards."
+210,motivation,"Some days winning is a shower, a meal and an early night."
+211,psychology,Your brain treats an unfinished task like an open tab. Writing down the next step is often enough to quiet it.
+212,tech,Good engineers know many tools. Great ones know when a spreadsheet is enough.
+213,habits,Say no to one thing this week that you'd normally agree to out of guilt.
+214,history,Leading artists protested against the Eiffel Tower as useless and monstrous. Taste takes time.
+215,motivation,Hard things get easier in a very specific way: you get better.
+216,history,"Zero as a number, with rules for calculating with it, was set out by the Indian mathematician Brahmagupta in 628."
+217,tech,Write the runbook while you're calm. Read it when you're not.
+218,habits,"Ask ""what would make this easier?"" before ""how do I try harder?"""
+219,motivation,A dream written down has already moved from wishing to planning.
+220,psychology,A label can explain you without defining you.
+221,tech,An index speeds up reads and slows down writes. Every shortcut in computing sends the bill somewhere.
+222,history,Diogenes reportedly told Alexander the Great to stop blocking his sunlight.
+223,habits,"End your shower routine, commute or coffee with one question: what matters today?"
+224,motivation,Be the friend to yourself that you'd be to someone trying this for the first time.
+225,psychology,A boundary isn't a punishment. It's an instruction manual.
+226,habits,Review your subscriptions every three months. Some of them are paying rent in your past.
+227,psychology,Your attention is the most honest record of your priorities.
+228,tech,"If a bug takes days to find and one line to fix, the days were the work."
+229,history,"Krakatoa's 1883 eruption was heard about 3,000 miles away."
+230,motivation,Start badly. Bad can be improved. Blank can't.
+231,tech,Hardware fails. Networks drop. Disks fill. Reliable software just assumes this from the start.
+232,motivation,Talent opens the conversation. Showing up finishes it.
+233,history,"The game of chess grew out of chaturanga, played in India around the 6th century."
+234,psychology,"The hindsight trap: once you know the ending, it feels like you always did."
+235,habits,Do a Sunday fridge check before you shop. You already own three mustards.
+236,history,"The people who built the pyramids appear to have been organised workers with bread, beer and medical care, not masses of slaves."
+237,motivation,"Whatever you're building, lay one brick today and go to bed proud."
+238,psychology,Feelings move faster when they're allowed. Blocked ones tend to come back louder.
+239,habits,Move your body in a way you don't hate. That's the version that lasts.
+240,tech,Read the error message twice. The first time you see what you expect. The second time you see what it says.
+241,psychology,"Anger often stands guard for something quieter, like hurt, fear or shame."
+242,motivation,You've survived every hard day so far. That's a real record.
+243,tech,Shipping teaches you what the roadmap can't.
+244,habits,"Cook once, eat twice. Leftovers are a gift from yesterday."
+245,history,"The word ""algorithm"" comes from the name of al-Khwarizmi, a 9th-century scholar who worked in Baghdad."
+246,tech,Every form field you remove is a small gift.
+247,history,Carrots were often purple or yellow before orange ones became dominant in Europe.
+248,motivation,"If it scares you and it matters, it's probably worth a closer look."
+249,habits,Track how you spend one ordinary day in half-hour blocks. It's humbling and useful.
+250,psychology,Boredom isn't empty. It's your mind asking for something worth doing.
+251,tech,A database outlives the application on top of it. Design the tables with care.
+252,habits,Block an hour in your calendar for deep work and defend it like a meeting with your boss.
+253,psychology,"Emotions are information, not instructions."
+254,motivation,You can be proud of how far you've come and still want more.
+255,history,"The word ""salary"" is linked to the Latin for salt. The popular story that Roman soldiers were paid in salt has little evidence behind it."
+256,tech,A good rollback plan makes you braver than a good test suite.
+257,history,"New Zealand gave women the vote in national elections in 1893, the first self-governing country to do so."
+258,motivation,Look back only to measure the distance.
+259,psychology,We trust confident people more than accurate ones. Keep a quiet score of who turns out right.
+260,habits,Sit down to rest on purpose. Scrolling is not the same as resting.
+261,psychology,We notice what changes and stop seeing what stays. That's why good things go quiet.
+262,history,In 1983 Soviet officer Stanislav Petrov judged a missile alert to be a false alarm. He was right.
+263,tech,Monitoring tells you something is wrong. Curiosity tells you why.
+264,habits,Do the task you're dreading first. The rest of the day gets lighter.
+265,motivation,The work nobody sees is what everyone notices later.
+266,history,Tutankhamun was a minor pharaoh. He's famous because his tomb was found nearly intact in 1922.
+267,motivation,The door you were not chosen for may have led to a very small room.
+268,habits,Unsubscribe from one email list a day. Within a month your inbox feels different.
+269,tech,Never store money as a floating point number. 0.1 + 0.2 is not quite 0.3 to a computer.
+270,psychology,"Hunger, tiredness and loneliness all do excellent impressions of a life crisis."
+271,tech,Encryption protects your data in transit. It can't protect you from sending it to the wrong person.
+272,history,Roman concrete harbours have survived two thousand years of seawater. Some modern ones struggle to reach a hundred.
+273,habits,Stretch while the kettle boils.
+274,psychology,Your inner critic often borrowed its voice from someone. You're allowed to return it.
+275,motivation,Your effort is not wasted just because it's not visible yet. Seeds are rarely photogenic.
+276,psychology,"Most people aren't against you. They're for themselves, and often distracted."
+277,history,Leonardo da Vinci left many works unfinished. Even genius had a drafts folder.
+278,tech,Computers do exactly what you say. That is both the good news and the bad news.
+279,motivation,"Quiet work, done daily, eventually makes a lot of noise."
+280,habits,Use the good plates on a Tuesday.
+281,history,"Hannibal crossed the Alps with elephants in 218 BC, won great battles, and still lost the war."
+282,motivation,Nobody can do your push-ups for you. Nobody can take them from you either.
+283,habits,"Do your future self one favour a day: refill it, file it, charge it, wash it."
+284,tech,AI can write the function. You still own the outage.
+285,psychology,Comparison is unfair by design: you see their highlights and your own backstage.
+286,history,Coffee houses in 17th-century London were called penny universities. A cup bought you the conversation.
+287,habits,"Track one habit, not ten. One tick a day is enough to build a chain."
+288,psychology,We often mistake a familiar pattern for a good one.
+289,tech,Keyboard shortcuts save seconds. What they really save is your train of thought.
+290,motivation,Energy follows action more often than action follows energy.
+291,psychology,What you resist saying in week one becomes an argument in month six.
+292,tech,A dependency is code you didn't write but still have to answer for.
+293,habits,Walk while you take phone calls.
+294,motivation,You can carry fear and keep walking. Most people do.
+295,history,"The phrase ""Pyrrhic victory"" comes from a king who beat Rome at a cost he couldn't afford to repeat."
+296,motivation,Rest if you must. Just leave your shoes by the door.
+297,history,Teaching existed at Oxford by 1096. The Aztec capital Tenochtitlan was founded in 1325. History doesn't line up the way we imagine.
+298,psychology,"The Dunning-Kruger lesson isn't ""other people are clueless."" It's ""I might be, and I wouldn't notice."""
+299,habits,Turn off every notification that isn't from a human.
+300,tech,Estimates are guesses with a suit on. Update them as soon as you learn something.
+301,psychology,We like people who are curious about us. It's one of the least used social skills.
+302,motivation,Do the brave thing small. Small brave still counts.
+303,history,Switzerland gave women the vote in federal elections only in 1971.
+304,tech,"Microservices solve a people problem. If you have three people, you may not have it."
+305,habits,Protect your first hour. It tends to set the tone for the other fifteen.
+306,psychology,Our first impression is fast. Our second look is fairer.
+307,habits,"Set your most used app to a daily limit, then notice when you reach for it anyway."
+308,tech,The best API is the one you can guess correctly.
+309,history,"The oldest known recipes for beer are Sumerian, and one doubles as a hymn to a goddess."
+310,motivation,"Do less, but mean it."
+311,habits,Learn one recipe by heart this month.
+312,psychology,You can understand why someone hurt you and still decide not to stay.
+313,motivation,Being a beginner is a temporary price for a permanent skill.
+314,history,Socrates left no writings of his own. What we know of him comes through others.
+315,tech,Simple is not the same as easy. Simple is usually what's left after the third attempt.
+316,psychology,"When someone is upset, ""Do you want help or do you want me to listen?"" is a powerful question."
+317,motivation,Progress loves boring days.
+318,habits,Keep a notebook nearby. Ideas are poor at waiting.
+319,history,"Potatoes, tomatoes and chillies all come from the Americas. Italian and Indian food looked very different before 1492."
+320,tech,"Prompts are specifications. Vague in, vague out was true long before chatbots."
+321,psychology,Being heard calms people faster than being corrected.
+322,history,Marcus Aurelius ran an empire and still wrote himself reminders to be patient. That notebook became Meditations.
+323,tech,The internet was built to connect trusting researchers. We've been adding locks ever since.
+324,motivation,You're not starting over. You're starting with experience.
+325,habits,Keep promises to yourself the way you'd keep them to a friend.
+326,history,The Domesday Book of 1086 was a tax survey. It's now one of our best windows into medieval England.
+327,tech,The most secure data is the data you never collected.
+328,psychology,You can miss someone and still be better off.
+329,motivation,You're allowed to outgrow a dream that once fitted you.
+330,habits,Call one person a week just to ask how they are.
+331,psychology,Revenge promises relief and usually delivers more thinking about it.
+332,history,"The shortest war on record, between Britain and Zanzibar in 1896, lasted under an hour."
+333,motivation,Begin again is one of the strongest sentences in any language.
+334,habits,"Save something the day you're paid, before spending has an opinion."
+335,tech,Good data beats a clever model more often than clever people like to admit.
+336,psychology,The mere exposure effect: we tend to like things more simply because they're familiar. Ads know this. So should you.
+337,history,"Shah Jahan built the Taj Mahal for Mumtaz Mahal. He spent his last years confined, within sight of it."
+338,habits,Eat something green today. That's the whole post.
+339,motivation,The mountain doesn't care how you feel. That's oddly freeing.
+340,tech,Asking AI for code without reading it is copying from a stranger who sounds very sure.
+341,habits,Leave a sentence unfinished when you stop writing. Tomorrow you'll know where to start.
+342,motivation,"If you can't find a path, check whether you're the one supposed to make it."
+343,history,"The city of Mohenjo-daro had street grids and covered drains more than 4,000 years ago."
+344,tech,Automate the task you do weekly. Leave the one you do yearly in a checklist.
+345,psychology,"We feel busy when we're scattered, and calm when we're absorbed. The hours can be identical."
+346,tech,Caching is borrowing speed from the present and paying for it with confusion later.
+347,motivation,"You can't control the wind, but you can stop apologising for having sails."
+348,habits,Drink water when you think you're snacking from boredom. Then decide.
+349,history,The Rosetta Stone is a dull decree about a king's cult. It became priceless because it said it in three scripts.
+350,psychology,Notifications are other people's priorities arriving with a sound effect.
+351,history,A Babylonian clay tablet from around 1750 BC is a customer complaint about poor-quality copper. The merchant was called Ea-nasir.
+352,psychology,"An apology with ""but"" in it is a defence with good manners."
+353,habits,Keep fruit on the counter and biscuits in a high cupboard. Your environment votes too.
+354,motivation,Your pace is not a problem to be solved.
+355,tech,"The senior developer skill nobody lists: saying ""we don't need to build that."""
+356,habits,Put your walking shoes by the door tonight. Tomorrow's decision is already half made.
+357,motivation,Stop polishing the plan. Take it for a walk.
+358,psychology,"The planning fallacy: we expect our tasks to go smoothly, even when they never have before."
+359,tech,A model trained on the past will confidently predict more of it.
+360,history,"Samurai were often administrators as well as warriors, especially during Japan's long Edo peace."
+361,motivation,One honest hour beats a day of pretending to work.
+362,tech,"Tech changes quickly. Clear writing, patience and curiosity have been stable for a while."
+363,psychology,We overestimate how long bad news will hurt. The mind heals more than it predicts.
+364,history,Ada Lovelace published notes on programming a machine in 1843. The machine was never completed.
+365,habits,Drink a glass of water before your first coffee.
+366,motivation,Strong isn't never falling. It's knowing the way back up in the dark.
+367,tech,Dark mode won't fix your sleep. Putting the phone in another room might.
+368,history,Ignaz Semmelweis showed that handwashing saved mothers' lives in the 1840s. Many of his colleagues rejected the idea.
+369,psychology,"Scarcity makes ordinary things look precious. ""Only 2 left"" is talking to your fear, not your needs."
+370,habits,Grow one plant. It teaches consistency with very gentle feedback.
+371,motivation,Every expert is a beginner who kept an appointment with themselves.
+372,psychology,Silence in a conversation feels longer to you than it does to them.
+373,history,There's no good evidence that Vikings wore horned helmets in battle. Much of that image comes from 19th-century opera costumes.
+374,habits,Back up your photos this week. You know you've been meaning to.
+375,tech,Legacy code is code that made enough money to survive.
+376,history,The Eiffel Tower was meant to stand for 20 years. Its use as a radio antenna helped save it.
+377,psychology,Two people can live through the same event and carry home different stories. Both can be honest.
+378,habits,"Do a monthly reset: calendar, budget, inbox, wardrobe. One hour, big relief."
+379,motivation,You're not behind. You're on a road nobody else has walked.
+380,tech,Comments should explain why. The code already says what.
+381,history,Seneca wrote beautifully about simplicity while being one of the richest men in Rome. Advice is easier than practice.
+382,motivation,The finish line moves. Learn to enjoy the running.
+383,psychology,Nostalgia is memory with the boring parts removed.
+384,tech,Update your software. Many attacks use holes that already have a patch.
+385,habits,"Pause before you say yes. ""Let me check and get back to you"" is a full sentence."
+386,motivation,"Aim high, then lower the first step."
+387,psychology,"Multitasking is mostly fast switching, and each switch charges a fee."
+388,tech,Don't memorise everything. Learn what exists so you know what to look up.
+389,history,Shipping containers may have changed the 20th century as much as many famous politicians did.
+390,habits,Clean as you cook. You'll sit down to a meal and not a mess.
+391,motivation,Make something today that didn't exist this morning.
+392,psychology,"Pay attention to how you feel after seeing someone, not only during."
+393,habits,Spend five minutes at the end of each day clearing your downloads folder. Or start with one minute.
+394,history,The Suez Canal opened in 1869 and cut the sea route from Europe to India by thousands of miles.
+395,tech,"Undo is kinder than ""Are you sure?"""
+396,psychology,"Guilt says ""I did something bad."" Shame says ""I am bad."" Only one of them helps you repair things."
+397,motivation,Do it for the version of you who almost gave up.
+398,tech,Thank a maintainer today. Most of the messages they get are complaints.
+399,habits,Take a photo of one ordinary thing each day. In a year you'll have a record of your life.
+400,history,In 1859 a solar storm made telegraph systems spark. A similar one today would hit a far more wired world.
+401,motivation,Your worth was never on the scoreboard.
+402,psychology,"If everyone in the group agrees quickly, someone is probably keeping quiet."
+403,habits,"Do five minutes of a project daily. It stays warm, and warm things are easier to pick up."
+404,tech,Good software feels like it's on your side.
+405,history,"The Wright brothers' first powered flight in 1903 lasted 12 seconds. Sixty-six years later, people walked on the Moon."
+406,motivation,You have time to become good at something new. The years will pass anyway.
+407,habits,Go to bed at the same time for a week and see what happens to your patience.
+408,tech,SQL is over fifty years old and still one of the best career investments in tech.
+409,history,The Berlin Wall fell in 1989 partly because an official misread a note at a press conference.
+410,psychology,Our brains hate uncertainty so much that we sometimes prefer bad news to no news.
+411,tech,A feature nobody can find is the same as a feature you didn't build.
+412,history,"Before standard time, towns set their own clocks by the sun. Railways made that impossible to live with."
+413,motivation,Celebrate the small win. It's what big wins are made of.
+414,psychology,The spotlight effect: people notice your mistakes far less than you think. They're busy worrying about their own.
+415,habits,Spend the last ten minutes of work making the first ten minutes tomorrow easy.
+416,psychology,"Gratitude works best when it's specific. ""This tea, this chair, this ten minutes."""
+417,motivation,Small steps look silly until you turn around and see the distance.
+418,history,Voyager 1 launched in 1977 and has since crossed into interstellar space.
+419,habits,"Read the news once a day, not all day."
+420,tech,Make the right thing the default. Most people never open settings.
+421,history,Troy was thought to be pure legend by many until excavations at Hisarlik in the 1870s.
+422,tech,Version one should embarrass you a little and confuse nobody.
+423,motivation,"Consistency beats intensity, mostly because intensity goes home early."
+424,habits,"Keep a ""done"" list next to your to-do list. You do more than you remember."
+425,psychology,Self-control is easier when the temptation isn't in the room. Change the room.
+426,history,Japan's Edo period brought over 250 years with very little war.
+427,tech,"Good logs answer three questions: what happened, to whom, and when. Most logs answer none."
+428,habits,Never miss twice. One skipped day is life. Two is the start of a new habit.
+429,psychology,We call it a personality trait in others and a bad day in ourselves.
+430,motivation,Some seasons are for growing and some are for roots. Both count.
+431,habits,Plan your week on Sunday. Fifteen minutes saves a lot of Monday.
+432,psychology,Expectations are quiet contracts the other person never signed.
+433,history,"Pompeii's walls are covered in graffiti: jokes, insults, adverts and declarations of love. People have always been people."
+434,motivation,"There's no shortcut, but there is company. Ask for help."
+435,tech,"Naming is hard because naming is understanding. If you can't name the function, you may not know what it does yet."
+436,motivation,Be stubborn about the goal and flexible about the route.
+437,history,Stonehenge was built in stages over many centuries. Nobody who started it saw it finished.
+438,habits,Stand up once an hour. Your back keeps accounts.
+439,psychology,Fear shrinks when it gets details. Write down exactly what you think will happen.
+440,tech,The best documentation is one working example you can copy.
+441,psychology,"Praise effort and strategy, not just talent. Talent can't tell a child what to do next."
+442,habits,Eat one meal a day without a screen.
+443,motivation,Pressure tells you that something matters. Patience tells you that it can wait an hour.
+444,history,"Most people in history never made it into a book. They baked, buried, planted and sang. That's history too."
+445,tech,Retry with a delay that grows. Hammering a struggling server is how small outages become big ones.
+446,habits,Get outside light early in the day. It helps your body clock know what time it is.
+447,tech,The fastest network request is the one you never make.
+448,psychology,We fear public speaking partly because being judged by the group once had real consequences.
+449,motivation,The best time to ask was earlier. The next best is before lunch.
+450,history,"The first photograph of a person we know of shows a man in Paris in 1838. He stood still long enough, probably for a shoe shine."
+451,motivation,You were not made to be impressive every day. Be present for some of them.
+452,tech,Public Wi-Fi is fine for reading the news. Save the banking for your own connection.
+453,psychology,Belonging isn't fitting in. Fitting in asks you to edit yourself first.
+454,habits,"Try the 20-20-20 rule on screens: every 20 minutes, look at something 20 feet away for 20 seconds."
+455,history,"The Apollo 13 crew survived partly thanks to a filter adapter made from bags, cardboard and tape."
+456,tech,"Every ""quick question"" costs the person answering about as much focus as a short meeting."
+457,history,Mansa Musa's 14th-century pilgrimage reportedly put so much gold into Cairo that its value dropped for years.
+458,habits,"Start meetings with the decision you need, not the background."
+459,psychology,Changing your mind in public is a skill. Treat people well when they do it.
+460,motivation,The world has plenty of critics. It is always short of people who begin.
+461,psychology,Losing 100 stings more than finding 100 pleases. That gap quietly shapes many of our decisions.
+462,motivation,"A bad chapter isn't the end of the book. Turn the page, even slowly."
+463,tech,Temporary fixes have the longest lifespan in software.
+464,habits,Keep your desk clear of everything but today.
+465,history,Napoleon wasn't especially short. He was around average height for a Frenchman of his time.
+466,tech,"Learn to read a stack trace from the line you own, not the line that scares you most."
+467,history,"The Great Fire of London in 1666 destroyed over 13,000 houses. Officially recorded deaths were only a handful, though the true number is unknown."
+468,motivation,"Choose the regret you could live with: trying, or wondering."
+469,psychology,"Growth can feel like loss at first, because you are leaving someone behind: the old you."
+470,habits,Walk the same route often enough to notice what changes.
+471,tech,Every config option is a decision the developer handed to the user.
+472,habits,A ten-minute walk after a meal is one of the simplest good habits there is.
+473,motivation,A no today isn't a never. Sometimes it's just bad timing in a suit.
+474,history,The Terracotta Army was found in 1974 by farmers digging a well.
+475,psychology,"Judge a decision by what you knew then, not by what you know now."
+476,history,The Ottoman Empire began around 1300 and ended in 1922. It overlapped with both Marco Polo and Charlie Chaplin.
+477,psychology,Overthinking is often a decision wearing a disguise. You know. You just don't like it.
+478,motivation,"If the plan failed, thank it for the information and draw another one."
+479,habits,"Write by hand once a day, even if it's only a shopping list."
+480,tech,Delete the code. Git remembers it so you don't have to.
+481,history,"Around 240 BC, Eratosthenes estimated the size of the Earth using shadows, a well and geometry."
+482,psychology,A story with one victim moves us more than a statistic with a million. Notice when that steers you.
+483,motivation,Dreams don't expire. They do get dusty.
+484,habits,"Pick your outfit, breakfast and workout once a week, not once a day."
+485,tech,Premature optimisation wastes time. So does ignoring a query that takes nine seconds.
+486,history,Nalanda in India drew students from across Asia centuries before most European universities existed.
+487,habits,Make your bad habits inconvenient. Log out. Delete the app. Hide the remote.
+488,psychology,You don't have to believe every thought you think.
+489,motivation,"Saying ""I don't know yet"" keeps the door open."
+490,tech,"Accessibility is not an edge case. Captions, contrast and keyboard support help everyone at some point."
+491,motivation,"If you're tired, change the pace before you change the goal."
+492,habits,Pack your bag the night before. Morning you is not a reliable employee.
+493,psychology,"Memory isn't a recording. Each time you recall something, you partly rebuild it."
+494,history,Marie Curie won Nobel Prizes in two different sciences. Her notebooks are still radioactive.
+495,tech,A password manager is the rare security upgrade that also makes life easier.
+496,habits,Practise your craft before you consume other people's work.
+497,motivation,"Take the feedback, leave the insult, keep the direction."
+498,psychology,You're not lazy for avoiding a task. Ask what feeling you're avoiding. It's usually more useful.
+499,tech,The cloud is a great deal until you forget to switch something off.
+500,history,Tea was once so valuable in Britain that households kept it in a locked box.
